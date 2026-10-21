@@ -25,13 +25,13 @@ ARG \
     PIPER_GROUP \
     PIPER_USER \
     PIPER_REPO_URL="https://github.com/OHF-Voice/piper1-gpl" \
-    PIPER_VERSION="v1.4.2" \
+    PIPER_VERSION="v1.8.0" \
     WHISPER_GROUP \
     WHISPER_REPO_URL="https://github.com/rhasspy/wyoming-faster-whisper" \
     WHISPER_USER \
-    WHISPER_VERSION="v3.1.0" \
+    WHISPER_VERSION="v3.8.1" \
     WYOMING_PIPER_REPO_URL="https://github.com/rhasspy/wyoming-piper" \
-    WYOMING_PIPER_VERSION="v2.2.2"
+    WYOMING_PIPER_VERSION="v2.5.2"
 
 COPY CHANGELOG.md /usr/src/container/CHANGELOG.md
 COPY LICENSE /usr/src/container/LICENSE
